@@ -25,3 +25,11 @@ Yozons is the name of the dynamic layer on our pages. It is a client-side ecosys
 ## Zones
 
 Several years ago, we did a UX analysis to determine how frequently we should interrupt the reading experience with alternative content including ads, marketing CTAs and links to alternative content. To simplify conversation, we called these interruptions "zones". Each department got designated zones to inject content after the initial page load. The system is more fluid now, but the term lives on. Zones still referes to any content not created by the reporter directly in the CMS.
+
+## Ladon
+
+Ladon is a server implementation of Vue.js, and is used to distribute snippets of HTML or standalone pages. The files are stored in a separate repository from WPS so that they can be updated more frequently than the standard two-week sprint cycle. The contents of each file is typically small and completely static HTML.
+
+## The Bucket
+
+In 2021, DevOps set up a sync making files stored in a Google Cloud Bucket accessible on each market. This was a major leap for us, as it allowed us to serve files directly from the primary domain. We call this The Bucket, and is where we store element class files, creative assets for projects and custom skins. It is synced every 15 minutes.
